@@ -1,60 +1,199 @@
-# About Me
+# Dhruva S
 
-I am a Computer Science student and software developer focused on building scalable applications, AI-powered systems, and reliable backend solutions.
+### Software Developer | AI/ML | Full-Stack | Backend Engineering
 
-## Currently Working On
+I am a Computer Science student and software developer focused on building
+intelligent, scalable, and practical software systems.
 
-Full-stack applications, backend services, AI integrations, and automation systems.
-
-## Open to Collaborating On
-
-AI/ML, backend engineering, full-stack development, open-source, and innovative software projects.
-
-## Currently Learning
-
-Data Structures and Algorithms, system design, cloud infrastructure, and DevOps.
-
-## Technical Interests
-
-Artificial Intelligence, Backend Engineering, Distributed Systems, APIs, Database Systems, and Automation.
-
-## Technologies
-
-Python, FastAPI, React, TypeScript, PostgreSQL, Docker, Git, REST APIs, and AI/ML frameworks.
-
-## Ask Me About
-
-Backend development, API architecture, database design, deployment, and AI integration.
-
-## Career Focus
-
-Building production-ready software that solves real-world problems.
-
-
-## 🌐 Socials:
-## Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hey.dhruva20@gmail.com)
-[![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?logo=mastodon&logoColor=white)](https://mastodon.social/@DhruvaS)
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Hey-Dhruv-15&theme=dracula&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Hey-Dhruv-15&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Hey-Dhruv-15&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Hey-Dhruv-15&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Hey-Dhruv-15&limit=5&theme=dark&combine_all_yearly_contributions=true)
+My work combines software engineering, artificial intelligence, computer
+vision, real-time systems, and automation to solve real-world problems.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Hey-Dhruv-15&icon=5&color=4)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About
+
+I enjoy turning ideas into functional products — from intelligent monitoring
+systems and computer-vision applications to full-stack platforms and
+AI-powered tools.
+
+My primary interests include:
+
+- Artificial Intelligence and Machine Learning
+- Backend Engineering and API Architecture
+- Computer Vision
+- Real-Time Systems
+- Full-Stack Development
+- Automation
+- Database Engineering
+- Cloud Infrastructure and DevOps
+- System Design
+
+I am particularly interested in projects where software interacts with the
+real world and creates measurable impact.
+
+---
+
+## Selected Projects
+
+### ElderWatchAI — Intelligent Elderly Monitoring System
+
+An AI-powered safety and monitoring platform designed to help protect elderly
+people through real-time activity monitoring and emergency detection.
+
+The system combines computer vision, pose estimation, real-time communication,
+and wearable sensor data to detect potentially dangerous situations.
+
+**Key capabilities:**
+
+- Real-time fall detection
+- Human pose estimation
+- No-motion verification
+- Real-time monitoring
+- Wearable vital-sign integration
+- Emergency event detection
+- Parent and caregiver monitoring portal
+- Hospital and ambulance integration
+- Real-time WebSocket communication
+
+**Technology:** React · Vite · Node.js · TypeScript · Python · MediaPipe ·
+Socket.IO · FastAPI
+
+---
+
+### Veronica Studio — Image to Interactive 3D
+
+An experimental platform focused on transforming 2D images into interactive
+3D environments.
+
+The concept combines AI-based 3D reconstruction with an interactive
+game-like environment where generated assets can be explored in real time.
+
+**Key capabilities:**
+
+- Image-to-3D reconstruction
+- AI-generated 3D meshes
+- Automated environment generation
+- Interactive 3D exploration
+- WASD-based movement
+- Camera and object rotation
+- Unity-based environment integration
+
+**Technology:** Python · TripoSR · FastAPI · React · Electron · Unity
+
+---
+
+### VIGRIP
+
+A software project focused on intelligent monitoring and real-time
+interaction, combining application development with AI-driven functionality.
+
+The project explores the use of intelligent systems to improve monitoring,
+automation, and user interaction.
+
+**Focus:** AI · Computer Vision · Real-Time Systems · Full-Stack Development
+
+---
+
+### NeuroAxis
+
+An AI-oriented project exploring intelligent systems and data-driven
+processing to assist with complex analysis and decision-making.
+
+**Focus:** Artificial Intelligence · Machine Learning · Data Processing
+
+---
+
+### RetinAI
+
+An AI-based computer vision project focused on image analysis and intelligent
+detection.
+
+The project explores how machine learning and computer vision can be applied
+to assist in identifying visual patterns and extracting meaningful insights
+from medical imagery.
+
+**Focus:** Computer Vision · Deep Learning · Image Processing · AI
+
+---
+
+### BHISHMA
+
+A technology-driven project focused on developing practical software
+solutions using modern application architecture and intelligent automation.
+
+**Focus:** Software Engineering · Automation · AI Integration
+
+---
+
+### Pronouncify
+
+A language-focused application designed to assist users with pronunciation
+and language accessibility using speech and text-processing technologies.
+
+**Focus:** Speech Processing · Natural Language Processing · Translation ·
+Text-to-Speech
+
+---
+
+## Technical Skills
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+### Backend
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Artificial Intelligence
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
+
+### Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+### DevOps & Infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
+
+## Areas of Interest
+
+```text
+Artificial Intelligence
+Machine Learning
+Computer Vision
+Backend Engineering
+System Design
+Distributed Systems
+Real-Time Applications
+API Architecture
+Database Systems
+Automation
+Cloud Infrastructure
+DevOps
+3D Reconstruction
